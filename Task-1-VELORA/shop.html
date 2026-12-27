@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Shop Collection</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="home.html" class="logo">VELORA</a>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="wishlist.html">♡ Wishlist</a>
+                <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+                <a href="profile.html">Profile</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="shop-page">
+
+        <section class="shop-hero">
+            <p>THE VELORA COLLECTION</p>
+            <h1>Discover Your Style.</h1>
+            <span>Fashion for every mood, moment and version of you.</span>
+        </section>
+
+        <section class="shop-content">
+
+            <div class="shop-heading">
+                <div>
+                    <p>CURATED FOR YOU</p>
+                    <h2>Explore All Products</h2>
+                </div>
+
+                <span id="shopProductCount">Loading products...</span>
+            </div>
+
+            <div class="shop-search">
+                <input type="search" id="shopSearch" placeholder="Search clothing, bags, footwear...">
+            </div>
+
+            <div class="shop-filters">
+
+                <button class="shop-filter active" data-category="All">
+                    All Products
+                </button>
+
+                <button class="shop-filter" data-category="Clothing">
+                    Clothing
+                </button>
+
+                <button class="shop-filter" data-category="Bags">
+                    Bags
+                </button>
+
+                <button class="shop-filter" data-category="Accessories">
+                    Accessories
+                </button>
+
+                <button class="shop-filter" data-category="Footwear">
+                    Footwear
+                </button>
+
+            </div>
+
+            <div id="shopProductGrid" class="shop-product-grid">
+                <p>Loading VELORA collection...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="velora-footer">
+        <h2>VELORA</h2>
+        <p>Fashion, confidence and affordability — all in one place.</p>
+
+        <div class="footer-links">
+            <a href="home.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About Us</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="cart.html">Shopping Cart</a>
+        </div>
+
+        <div class="footer-bottom">
+            Made with love, from women to women.
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

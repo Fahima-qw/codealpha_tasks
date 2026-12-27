@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Shopping Cart</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">VELORA</div>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="home.html#categories">Categories</a></li>
+                <li><a href="home.html#products">Shop</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="login.html">Profile</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="shopping-container">
+
+        <h1>My Shopping Cart</h1>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-summary">
+            <h2>Total: ₹<span id="cartTotal">0</span></h2>
+
+            <button onclick="checkout()" class="checkout-btn">
+                Proceed to Checkout
+            </button>
+        </div>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
