@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — NEXORA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="mobile-topbar" id="mobile-topbar"></header>
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <div class="app-shell no-right-sidebar">
+    <aside class="sidebar-left" id="sidebar-left"></aside>
+
+    <main class="main-content">
+      <section class="page-header">
+        <div>
+          <h1>Settings</h1>
+          <p>Manage your profile details, avatar, and account security.</p>
+        </div>
+      </section>
+
+      <div class="settings-grid">
+        <section class="card">
+          <div class="settings-card-header">
+            <h2>Profile Information</h2>
+            <p>Changes appear immediately across your profile and posts.</p>
+          </div>
+
+          <div class="profile-preview-row">
+            <div id="settings-avatar-preview"></div>
+            <div>
+              <div class="text-sm font-semibold">Profile Picture Preview</div>
+              <div class="text-xs text-secondary">Paste any HTTPS image URL below to update your avatar.</div>
+            </div>
+          </div>
+
+          <div class="alert hidden" id="settings-profile-alert" role="alert"></div>
+
+          <form id="settings-profile-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="settings-name">Full name</label>
+              <input type="text" id="settings-name" class="form-input" maxlength="60" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="settings-username">Username</label>
+              <input type="text" id="settings-username" class="form-input" maxlength="24" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="settings-email">Email address</label>
+              <input type="email" id="settings-email" class="form-input" disabled>
+              <span class="form-hint">Your registered email cannot be changed here.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="settings-bio">Bio</label>
+              <textarea id="settings-bio" class="form-textarea" maxlength="240" rows="3" placeholder="Tell others about yourself..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="settings-picture">Profile picture URL <span class="form-label-optional">(optional)</span></label>
+              <input type="url" id="settings-picture" class="form-input" placeholder="https://example.com/avatar.jpg">
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="settings-profile-submit">Save Profile Changes</button>
+          </form>
+        </section>
+
+        <section class="card">
+          <div class="settings-card-header">
+            <h2>Change Password</h2>
+            <p>Use a strong password of at least 6 characters.</p>
+          </div>
+
+          <div class="alert hidden" id="settings-password-alert" role="alert"></div>
+
+          <form id="settings-password-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="pwd-current">Current password</label>
+              <input type="password" id="pwd-current" class="form-input" autocomplete="current-password" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pwd-new">New password</label>
+              <input type="password" id="pwd-new" class="form-input" autocomplete="new-password" minlength="6" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pwd-confirm">Confirm new password</label>
+              <input type="password" id="pwd-confirm" class="form-input" autocomplete="new-password" minlength="6" required>
+            </div>
+            <button type="submit" class="btn btn-secondary" id="settings-password-submit">Update Password</button>
+          </form>
+        </section>
+
+        <section class="card">
+          <div class="settings-card-header">
+            <h2>Session</h2>
+            <p>Sign out of your NEXORA account on this device.</p>
+          </div>
+          <button type="button" class="btn btn-danger" id="settings-logout-btn">Logout</button>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav"></nav>
+
+  <script src="js/config.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/settings.js"></script>
+</body>
+</html>

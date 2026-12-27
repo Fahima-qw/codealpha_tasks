@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — NEXORA</title>
+  <meta name="description" content="NEXORA — A minimal, modern social media platform built for meaningful conversations.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="mobile-topbar" id="mobile-topbar"></header>
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar-left" id="sidebar-left" aria-label="Sidebar"></aside>
+
+    <main class="main-content">
+      <section class="welcome-card" id="welcome-section">
+        <div>
+          <h1 class="welcome-title">Welcome to NEXORA</h1>
+          <p class="welcome-subtitle">Loading your workspace...</p>
+        </div>
+      </section>
+
+      <section class="composer-card" aria-label="Create a post">
+        <form id="create-post-form" novalidate>
+          <div class="composer-top">
+            <div id="composer-avatar"></div>
+            <div class="composer-fields">
+              <textarea
+                id="post-content-input"
+                class="composer-textarea"
+                placeholder="Share an update, idea, or #topic with your network..."
+                maxlength="1500"
+                rows="3"
+                required
+              ></textarea>
+              <div class="composer-image-row hidden" id="composer-image-row">
+                <input
+                  type="url"
+                  id="post-image-input"
+                  class="form-input"
+                  placeholder="Paste an image URL (https://...)"
+                >
+                <div class="composer-preview hidden" id="composer-preview">
+                  <img id="composer-preview-img" src="" alt="Image preview">
+                  <button type="button" class="composer-preview-remove" id="remove-preview-btn" aria-label="Remove image"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="composer-footer">
+            <div class="composer-tools">
+              <button type="button" class="btn btn-ghost btn-sm" id="toggle-image-btn"></button>
+            </div>
+            <div class="composer-meta">
+              <span class="char-count" id="composer-char-count">0/1500</span>
+              <button type="submit" class="btn btn-primary btn-sm" id="publish-post-btn">Publish</button>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <div class="tabs" role="tablist" aria-label="Feed filter">
+        <button type="button" class="tab-btn active" role="tab" data-feed-tab="all">For You</button>
+        <button type="button" class="tab-btn" role="tab" data-feed-tab="following">Following</button>
+      </div>
+
+      <section class="feed-list" id="feed-list" aria-live="polite"></section>
+
+      <div class="load-more-wrap hidden" id="load-more-wrap">
+        <button type="button" class="btn btn-secondary btn-sm" id="load-more-btn">Load more posts</button>
+      </div>
+    </main>
+
+    <aside class="sidebar-right" id="sidebar-right" aria-label="Discovery sidebar"></aside>
+  </div>
+
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Mobile navigation"></nav>
+
+  <script src="js/config.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/posts.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

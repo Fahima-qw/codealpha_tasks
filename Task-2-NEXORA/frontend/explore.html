@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore — NEXORA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="mobile-topbar" id="mobile-topbar"></header>
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar-left" id="sidebar-left"></aside>
+
+    <main class="main-content">
+      <section class="page-header">
+        <div>
+          <h1>Explore</h1>
+          <p>Discover trending posts, topics, and people across NEXORA.</p>
+        </div>
+      </section>
+
+      <div class="card card-compact">
+        <div class="search-box">
+          <span id="explore-search-icon" style="display:flex;align-items:center;"></span>
+          <input
+            type="search"
+            id="explore-search-input"
+            class="form-input"
+            placeholder="Search posts or people by username..."
+            aria-label="Search posts or people"
+          >
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Explore filter">
+        <button type="button" class="tab-btn active" role="tab" data-explore-tab="latest">Latest</button>
+        <button type="button" class="tab-btn" role="tab" data-explore-tab="popular">Popular</button>
+        <button type="button" class="tab-btn" role="tab" data-explore-tab="people">People</button>
+      </div>
+
+      <div class="filter-banner hidden" id="explore-filter-banner"></div>
+
+      <section class="feed-list" id="explore-results" aria-live="polite"></section>
+
+      <section class="hidden" id="explore-users-section">
+        <div class="user-grid" id="explore-users-grid"></div>
+      </section>
+    </main>
+
+    <aside class="sidebar-right" id="sidebar-right"></aside>
+  </div>
+
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav"></nav>
+
+  <script src="js/config.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/posts.js"></script>
+  <script src="js/explore.js"></script>
+</body>
+</html>

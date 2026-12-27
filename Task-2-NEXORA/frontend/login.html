@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — NEXORA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="auth-page">
+    <aside class="auth-showcase">
+      <div class="auth-brand">
+        <span class="brand-mark">N</span>
+        <span class="brand-name">NEXORA</span>
+      </div>
+
+      <div class="auth-showcase-body">
+        <h1 class="auth-showcase-title">Connect without the noise.</h1>
+        <p class="auth-showcase-desc">
+          A clean, distraction-free social platform designed for creators, developers, and curious minds to share ideas and build real networks.
+        </p>
+        <div class="auth-features">
+          <div class="auth-feature">
+            <span class="auth-feature-icon" id="feat-1"></span>
+            <span>Share posts with optional imagery and hashtags</span>
+          </div>
+          <div class="auth-feature">
+            <span class="auth-feature-icon" id="feat-2"></span>
+            <span>Follow people, engage via likes and live comments</span>
+          </div>
+          <div class="auth-feature">
+            <span class="auth-feature-icon" id="feat-3"></span>
+            <span>Secured with bcrypt hashing and JWT authentication</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-showcase-footer">
+        NEXORA · Full Stack Social Media Platform
+      </div>
+    </aside>
+
+    <main class="auth-form-panel">
+      <div class="auth-card">
+        <div class="auth-card-brand">
+          <span class="brand-mark">N</span>
+          <span class="brand-name">NEXORA</span>
+        </div>
+
+        <h2 class="auth-card-title">Welcome back</h2>
+        <p class="auth-card-subtitle">Sign in to continue to your NEXORA feed.</p>
+
+        <div class="alert alert-error hidden" id="login-error" role="alert"></div>
+
+        <form id="login-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="login-identifier">Email or Username</label>
+            <input
+              type="text"
+              id="login-identifier"
+              class="form-input"
+              placeholder="you@example.com or username"
+              autocomplete="username"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="login-password">Password</label>
+            <div class="password-field">
+              <input
+                type="password"
+                id="login-password"
+                class="form-input"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+              >
+              <button type="button" class="password-toggle" id="toggle-password" aria-label="Show password"></button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-full mt-2" id="login-submit">Sign In</button>
+        </form>
+
+        <div class="auth-switch">
+          New to NEXORA? <a href="register.html">Create an account</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ui.js"></script>
+  <script>
+    document.getElementById('feat-1').innerHTML = window.Icons.edit;
+    document.getElementById('feat-2').innerHTML = window.Icons.users;
+    document.getElementById('feat-3').innerHTML = window.Icons.lock;
+  </script>
+  <script src="js/login.js"></script>
+</body>
+</html>
